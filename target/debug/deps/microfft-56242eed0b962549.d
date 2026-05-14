@@ -1,0 +1,12 @@
+C:\Users\good5\rust-voice-changerApp\target\debug\deps\microfft-56242eed0b962549.d: C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\lib.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\complex.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\inverse.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\real.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\cfft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\ifft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\rfft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\tables.rs
+
+C:\Users\good5\rust-voice-changerApp\target\debug\deps\libmicrofft-56242eed0b962549.rmeta: C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\lib.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\complex.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\inverse.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\real.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\cfft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\ifft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\rfft.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\tables.rs
+
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\lib.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\complex.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\inverse.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\real.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\cfft.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\ifft.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\impls\rfft.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\microfft-0.6.0\src\tables.rs:

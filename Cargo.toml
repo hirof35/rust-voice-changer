@@ -1,0 +1,20 @@
+[package]
+name = "rust-voice-changer-app"
+version = "0.1.0"
+edition = "2021" # 現時点で安定しているのは2021です。2024を使う場合は最新のツールチェーンが必要です。
+
+[dependencies]
+# --- 共通ライブラリ ---
+cpal = "0.15"
+egui = "0.24"
+eframe = "0.24"
+crossbeam-channel = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+hound = "3.5"
+fundsp = "0.18"
+ringbuf = "0.3"
+egui_plot = "0.24" # これを追加！バージョンは egui と合わせます
+# --- Windows専用の補足設定 ---
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3", features = ["winuser", "windef", "wingdi", "shellapi"] }

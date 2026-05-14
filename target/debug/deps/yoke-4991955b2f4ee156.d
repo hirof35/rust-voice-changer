@@ -1,0 +1,13 @@
+C:\Users\good5\rust-voice-changerApp\target\debug\deps\yoke-4991955b2f4ee156.d: C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\lib.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\cartable_ptr.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\either.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\kinda_sorta_dangling.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\macro_impls.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\utils.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yoke.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yokeable.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\zero_from.rs
+
+C:\Users\good5\rust-voice-changerApp\target\debug\deps\libyoke-4991955b2f4ee156.rmeta: C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\lib.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\cartable_ptr.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\either.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\kinda_sorta_dangling.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\macro_impls.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\utils.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yoke.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yokeable.rs C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\zero_from.rs
+
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\lib.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\cartable_ptr.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\either.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\kinda_sorta_dangling.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\macro_impls.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\utils.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yoke.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\yokeable.rs:
+C:\Users\good5\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\yoke-0.8.2\src\zero_from.rs:
